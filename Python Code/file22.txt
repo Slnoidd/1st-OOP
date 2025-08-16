@@ -1,0 +1,8 @@
+a = ['Azka', 'Bashir', 'Chetna', 'Danish', 'Esha', 'Faisal', 'Gurpreet', 'Hina', 'Irfan', 'Jaspreet']
+b = a.pop(1)
+print(a)
+
+
+
+
+

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Latar Belakang Gelap</title>
+<style>
+  body {
+    background-color: #333; /* Warna latar belakang gelap */
+    color: white; /* Warna teks agar terlihat pada latar belakang gelap */
+  }
+</style>
+</head>
+<body>
+
+  <h1>Judul dengan Latar Belakang Gelap</h1>
+  <p>Ini adalah contoh teks pada latar belakang gelap.</p>
+
+</body>
+</html>

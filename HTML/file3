@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Halaman HTML Dasar</title>
+</head>
+<body>
+    <h1>Selamat Datang di Website Saya</h1>
+    <p>Ini adalah paragraf pertama dalam HTML.</p>
+    
+    <h2>Tentang Saya</h2>
+    <p>Nama saya Slnoid, saya tertarik pada teknologi, filsafat, dan ekonomi.</p>
+
+    <h3>Daftar Hobi</h3>
+    <ul>
+        <li>Ngoding</li>
+        <li>Membaca</li>
+        <li>Berkebun</li>
+    </ul>
+
+    <h3>Link Favorit</h3>
+    <a href="https://www.openai.com" target="_blank">Kunjungi OpenAI</a>
+
+    <h3>Gambar Contoh</h3>
+    <img src="https://via.placeholder.com/150" alt="Contoh Gambar">
+
+    <h3>Formulir Kontak</h3>
+    <form>
+        <label>Nama:</label><br>
+        <input type="text" name="nama"><br>
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+        <input type="submit" value="Kirim">
+    </form>
+</body>
+</html>
